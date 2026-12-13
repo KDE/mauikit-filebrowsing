@@ -144,6 +144,8 @@ if(${KIO_AVAILABLE})
 endif()
 
 target_link_libraries(MauiKitFileBrowsing${MAUI_MAJOR_VERSION}
+    PUBLIC
+    MauiKit${MAUI_MAJOR_VERSION}
     PRIVATE
     KF${KF_MAJOR_VERSION}::I18n
     Qt${QT_MAJOR_VERSION}::Core
@@ -152,8 +154,7 @@ target_link_libraries(MauiKitFileBrowsing${MAUI_MAJOR_VERSION}
     Qt${QT_MAJOR_VERSION}::Sql
     Qt${QT_MAJOR_VERSION}::Xml
     Qt${QT_MAJOR_VERSION}::Concurrent
-    Qt${QT_MAJOR_VERSION}::Network
-    MauiKit${MAUI_MAJOR_VERSION})
+    Qt${QT_MAJOR_VERSION}::Network)
 
 target_link_libraries(MauiKitFileBrowsing${MAUI_MAJOR_VERSION}plugin
     PRIVATE

@@ -5,7 +5,7 @@
 
 #include <QFile>
 
-#include <MauiKit4/Core/fmh.h>
+#include <fmh.h>
 
 #include "filebrowsing_export.h"
 

@@ -28,7 +28,7 @@
 #include <KFilePlacesModel>
 #include <Solid/Device>
 #else
-#include <MauiKit4/Core/appsettings.h>
+#include <appsettings.h>
 #endif
 
 #include <KLocalizedString>

@@ -26,7 +26,7 @@
 #include <QVariantMap>
 #include <QSqlDatabase>
 
-#include <MauiKit4/Core/fmh.h>
+#include <fmh.h>
 
 #include "fmstatic.h"
 

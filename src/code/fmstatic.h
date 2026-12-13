@@ -2,10 +2,10 @@
 
 #include <QtGlobal>
 
-#include <MauiKit4/Core/fmh.h>
+#include <fmh.h>
 
 #ifdef Q_OS_ANDROID
-#include <MauiKit4/Core/mauiandroid.h>
+#include <mauiandroid.h>
 #endif
 
 #include <QObject>

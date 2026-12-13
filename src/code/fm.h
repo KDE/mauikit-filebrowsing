@@ -7,7 +7,7 @@
 #include <QDirIterator>
 #include <QVector>
 
-#include <MauiKit4/Core/fmh.h>
+#include <fmh.h>
 
 #include "fmstatic.h"
 #include "filebrowsing_export.h"

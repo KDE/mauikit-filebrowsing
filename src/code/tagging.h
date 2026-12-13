@@ -24,7 +24,7 @@
 
 #include "filebrowsing_export.h"
 
-#include <MauiKit4/Core/fmh.h>
+#include <fmh.h>
 
 #define MAX_LIMIT 9999
 

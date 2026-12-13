@@ -22,7 +22,7 @@
 #include <QImage>
 #include <QQmlEngine>
 
-#include <MauiKit4/Core/mauilist.h>
+#include <mauilist.h>
 
 #include "filebrowsing_export.h"
 

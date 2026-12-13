@@ -3,7 +3,7 @@
 #include <QStringList>
 #include <QQmlEngine>
 
-#include <MauiKit4/Core/mauilist.h>
+#include <mauilist.h>
 class Tagging;
 class QTimer;
 /**

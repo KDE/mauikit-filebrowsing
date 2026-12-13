@@ -2,7 +2,7 @@
 
 #include <QObject>
 
-#include <MauiKit4/Core/mauilist.h>
+#include <mauilist.h>
 
 /**
  * @brief A model of services associated to a list of file URLs, that can handle its file content.
