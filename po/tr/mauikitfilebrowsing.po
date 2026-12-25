@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: mauikit-filebrowsing\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-12-24 18:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: src/code/fmlist.cpp:52 src/code/fmlist.cpp:94 src/code/fmlist.cpp:161
 #, kde-format
@@ -152,7 +152,7 @@ msgstr ""
 #: src/code/syncing.cpp:219
 #, kde-format
 msgid "the remote host name was not found (invalid hostname)"
-msgstr "Uzak makine adı bulunamadı (geçersiz makine adı)"
+msgstr "Uzak ana bilgisayar adı bulunamadı (geçersiz ana bilgisayar adı)"
 
 #: src/code/syncing.cpp:223
 #, kde-format
@@ -242,7 +242,8 @@ msgstr ""
 #: src/code/syncing.cpp:264
 #, kde-format
 msgid "the proxy host name was not found (invalid proxy hostname)"
-msgstr "Vekil makine adı bulunamadı (geçersiz vekil makine adı)"
+msgstr ""
+"Vekil ana bilgisayar adı bulunamadı (geçersiz vekil ana bilgisayar adı)"
 
 #: src/code/syncing.cpp:268
 #, kde-format
