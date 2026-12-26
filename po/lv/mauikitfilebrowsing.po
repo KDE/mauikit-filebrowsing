@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mauikit-filebrowsing package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-filebrowsing\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-07 16:59+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -72,7 +73,7 @@ msgstr "Dziņi"
 #: src/code/fmstatic.cpp:36
 #, kde-format
 msgid "Apps"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: src/code/fmstatic.cpp:37 src/code/fmstatic.cpp:44
 #, kde-format
@@ -477,7 +478,7 @@ msgstr "Datum"
 #: src/controls.6/FileDialog.qml:423
 #, kde-format
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: src/controls.6/FileDialog.qml:435
 #, kde-format
